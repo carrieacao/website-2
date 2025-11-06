@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Scale Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Recipe Scale Calculator</h1>
+            <p class="subtitle">Find recipes and adjust serving sizes instantly</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for recipes...">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="dietFilter">Diet:</label>
+                    <select id="dietFilter">
+                        <option value="">All</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="gluten free">Gluten Free</option>
+                        <option value="ketogenic">Keto</option>
+                        <option value="paleo">Paleo</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="mealFilter">Meal Type:</label>
+                    <select id="mealFilter">
+                        <option value="">All</option>
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                        <option value="dessert">Dessert</option>
+                        <option value="snack">Snack</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="sortFilter">Sort By:</label>
+                    <select id="sortFilter">
+                        <option value="popularity">Popularity</option>
+                        <option value="time">Cooking Time</option>
+                        <option value="calories">Calories</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <div id="errorMessage" class="error-message"></div>
+        <div id="loadingMessage" class="loading-message">Loading recipes...</div>
+
+        <section id="recipesContainer" class="recipes-container"></section>
+
+        <div id="recipeModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="recipeDetails"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
